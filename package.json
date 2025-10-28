@@ -1,0 +1,18 @@
+{
+  "name": "sesi10_denaniratafida",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "chromedriver": "^141.0.6",
+    "mocha": "^11.7.4",
+    "selenium-webdriver": "^4.38.0"
+  }
+}
